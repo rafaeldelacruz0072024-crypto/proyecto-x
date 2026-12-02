@@ -45,3 +45,20 @@
 }
 .nova-santa-hat::before { inset: auto 13% 0 0; height: 5px; }
 .nova-santa-hat::after { right: -2px; top: 6px; width: 6px; height: 6px; }
+
+/* Warm lights frame the screen above the navigation. */
+.nova-garland {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 9px;
+  z-index: 60;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 12px 3px,#ffe1a0 0 2px,transparent 4px),
+    radial-gradient(ellipse at 38px 2px,#df6469 0 2px,transparent 4px),
+    radial-gradient(ellipse at 65px 3px,#72d1a0 0 2px,transparent 4px);
+  background-size: 82px 9px;
+}
+header, nav.nav { border-bottom-color: #9c8151; }
+.hero-badge, .section-tag { border-color: #ad905d; }
+@media(max-width:600px) { .nova-snow span:nth-child(even) { display:none; } }
+@media print { .nova-garland,.nova-snow,.nova-santa-hat { display:none; } }
