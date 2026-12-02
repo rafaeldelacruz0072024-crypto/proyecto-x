@@ -23,6 +23,7 @@ import {
 import { MockEmail } from './components/MockEmailInbox';
 import { getSystemSettings } from './services/database';
 import { MIN_WITHDRAWAL } from './constants';
+import './holiday.css';
 import DashboardHeader from './components/DashboardHeader';
 import NetworkVisualization from './components/NetworkVisualization';
 import InvestmentPanel from './components/InvestmentPanel';
@@ -750,6 +751,14 @@ const App: React.FC = () => {
         />
 
         <div className={`flex-1 min-w-0 transition-all duration-300 ${isSidebarOpen ? 'md:ml-64' : ''}`}>
+        {activeTab === 'dashboard' && (
+          <div className="nova-snow" aria-hidden="true">
+            {Array.from({ length: 22 }, (_, i) => (
+              <span key={i} style={{ left: `${(i * 37 + 2) % 100}%`, fontSize: 8 + i % 7,
+                animationDuration: `${9 + i % 8}s`, animationDelay: `-${(i * 2.71) % 13}s` }}>❄</span>
+            ))}
+          </div>
+        )}
         <DashboardHeader
           user={profile || user}
           balance={walletBalance || 0}
