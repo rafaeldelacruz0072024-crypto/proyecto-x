@@ -50,6 +50,7 @@ const DashboardHeader: React.FC<Props> = ({ user, balance, onProfileClick, onMen
         <div className="relative group cursor-pointer max-[359px]:hidden" onClick={onProfileClick}>
           <div className="absolute inset-0 bg-proyecto-accent blur-2xl opacity-10 group-hover:opacity-30 transition-opacity"></div>
           <Logo size="sm" variant="icon" glow={true} className="relative z-10 transition-transform duration-700 hover:scale-105" />
+          <span className="nova-santa-hat" aria-hidden="true"><i /></span>
         </div>
 
         <div className="hidden lg:flex flex-col border-l border-white/10 pl-4">

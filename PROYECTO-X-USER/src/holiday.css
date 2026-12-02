@@ -1,0 +1,47 @@
+.nova-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.nova-snow span {
+  position: absolute;
+  top: -1.5rem;
+  color: #e8f8ff;
+  opacity: .48;
+  animation: nova-snowfall linear infinite;
+}
+@keyframes nova-snowfall {
+  from { transform: translate3d(-8px,0,0) rotate(-20deg); }
+  to { transform: translate3d(22px,calc(100vh + 3rem),0) rotate(105deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nova-snow { display: none; }
+}
+.nova-santa-hat {
+  position: absolute;
+  top: -4px;
+  left: 16%;
+  width: 23px;
+  height: 17px;
+  z-index: 11;
+  pointer-events: none;
+  transform: rotate(-14deg);
+}
+.nova-santa-hat i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(115deg,#ff585c,#b81032);
+  clip-path: polygon(3% 86%,31% 22%,51% 3%,70% 6%,100% 49%,76% 43%,80% 88%);
+}
+.nova-santa-hat::before, .nova-santa-hat::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  background: #fff8ed;
+  border-radius: 5px;
+}
+.nova-santa-hat::before { inset: auto 13% 0 0; height: 5px; }
+.nova-santa-hat::after { right: -2px; top: 6px; width: 6px; height: 6px; }
