@@ -356,7 +356,7 @@ const AuthPortal: React.FC<Props> = ({ onLogin, initialReferralCode, initialMode
       <div className="w-full max-w-md relative z-10 animate-fade-in lg:mr-auto lg:ml-[8vw]">
         <div className="flex flex-col items-center mb-10 relative">
           <div className="absolute -top-10 w-40 h-40 bg-proyecto-accent/10 rounded-full blur-[80px] animate-pulse"></div>
-          <Logo size="lg" variant="blue" glow className="transition-all hover:scale-105 duration-1000 ease-in-out" />
+          <div className="relative"><Logo size="lg" variant="blue" glow className="transition-all hover:scale-105 duration-1000 ease-in-out" /><span className="nova-santa-hat" aria-hidden="true"><i /></span></div>
           <div className="flex flex-col items-center mt-4">
             <p className="text-[10px] uppercase text-proyecto-accent font-black tracking-[0.6em] text-glow-cyan text-center opacity-90 animate-pulse">
               Nova Copy Trade
