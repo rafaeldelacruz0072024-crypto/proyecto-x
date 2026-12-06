@@ -341,7 +341,7 @@ const AuthPortal: React.FC<Props> = ({ onLogin, initialReferralCode, initialMode
         <div className="absolute inset-y-[7%] right-[3%] hidden w-[40%] rounded-[2.5rem] border border-proyecto-accent/25 bg-gradient-to-br from-proyecto-brand/55 via-emerald-950 to-[#07130e] shadow-[0_0_65px_rgba(97,226,148,0.18)] lg:block" />
         <div
           className="absolute inset-0 bg-[length:auto_100%] bg-[center_right] bg-no-repeat lg:mix-blend-screen"
-          style={{ backgroundImage: "url('/nova-login-background.png')" }}
+          style={{ backgroundImage: "url('/nova-navidad-hd.jpg')" }}
         />
       </div>
       <div className="fixed inset-0 bg-[linear-gradient(90deg,rgba(3,7,18,.94)_0%,rgba(3,7,18,.82)_38%,rgba(3,7,18,.24)_68%,rgba(3,7,18,.1)_100%)] pointer-events-none" />
