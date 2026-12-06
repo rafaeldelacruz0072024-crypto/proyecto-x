@@ -100,24 +100,24 @@ const AuthPortal: React.FC<Props> = ({ onLogin, initialReferralCode, initialMode
 
     // Input validation
     if (formData.name.trim().length < 2 || formData.name.length > 80) {
-      setError('El nombre debe tener entre 2 y 80 caracteres.');
+      setError(t('auth.errors.name_length'));
       return;
     }
     if (!/^[a-zA-Z0-9_]{3,30}$/.test(formData.username)) {
-      setError('El username debe tener 3-30 caracteres (letras, números, guión bajo).');
+      setError(t('auth.errors.username_invalid'));
       return;
     }
     const normalizedEmail = normalizeEmail(formData.email);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
-      setError('El email no es válido. Escribe un correo como nombre@dominio.com.');
+      setError(t('auth.errors.email_format'));
       return;
     }
     if (formData.password.length < 8) {
-      setError('La contraseña debe tener al menos 8 caracteres.');
+      setError(t('auth.errors.password_length'));
       return;
     }
     if (formData.phone && !/^\+?[\d\s\-()]{7,20}$/.test(formData.phone)) {
-      setError('El número de teléfono no es válido.');
+      setError(t('auth.errors.phone_invalid'));
       return;
     }
 
@@ -175,7 +175,7 @@ const AuthPortal: React.FC<Props> = ({ onLogin, initialReferralCode, initialMode
         localStorage.removeItem('nova_digital_binary_side');
         document.cookie = 'nova_digital_ref=;expires=Thu, 01 Jan 1970 00:00:00 UTC;path=/';
         setMode('login');
-        setError('Tu cuenta se creÃ³ correctamente. Revisa tu correo, confirma la cuenta y luego inicia sesiÃ³n.');
+        setError(t('auth.errors.confirmation'));
         return;
       }
 

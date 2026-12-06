@@ -435,7 +435,13 @@
         "human_verified": "Human Verified",
         "errors": {
             "bot_verification_required": "Please complete the anti-bot verification.",
-            "invalid_captcha": "Incorrect anti-bot code."
+            "invalid_captcha": "Incorrect anti-bot code.",
+            "name_length": "Your name must be 2–80 characters long.",
+            "email_format": "Enter a valid email address.",
+            "password_length": "Use at least 8 characters for your password.",
+            "phone_invalid": "Enter a valid phone number.",
+            "confirmation": "Check your email to confirm your account, then sign in.",
+            "username_invalid": "Use 3–30 letters, numbers or underscores for your username."
         },
         "2fa_modal": {
             "title": "Security Protocol",
