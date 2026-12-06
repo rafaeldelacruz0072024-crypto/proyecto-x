@@ -443,7 +443,13 @@
         "human_verified": "Verificado Correctamente",
         "errors": {
             "bot_verification_required": "Por favor, completa la verificación anti-bot.",
-            "invalid_captcha": "Código antibot incorrecto."
+            "invalid_captcha": "Código antibot incorrecto.",
+            "name_length": "El nombre debe tener entre 2 y 80 caracteres.",
+            "email_format": "El email no es válido. Escribe un correo como nombre@dominio.com.",
+            "password_length": "La contraseña debe tener al menos 8 caracteres.",
+            "phone_invalid": "El número de teléfono no es válido.",
+            "confirmation": "Tu cuenta se creó correctamente. Revisa tu correo, confirma la cuenta y luego inicia sesión.",
+            "username_invalid": "El username debe tener 3-30 caracteres (letras, números, guión bajo)."
         },
         "2fa_modal": {
             "title": "Protocolo de Seguridad",
