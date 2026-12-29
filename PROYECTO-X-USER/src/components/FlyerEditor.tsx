@@ -323,7 +323,7 @@ function drawFlyer(
     ctx.stroke();
 
     const stats = [
-        { value: '0.2–2%',  label: 'ROI SEGÚN CICLO',     color: t.glow },
+        { value: '2.5–5%',  label: 'ROI DIARIO POR NODO',     color: t.glow },
         { value: '200%',  label: 'MAX CAP',            color: t.ring },
         { value: '30',    label: 'REFERRAL LEVELS',    color: t.accent },
         { value: 'VIAJES',  label: 'PLAN DE CARRERA',  color: t.badge },
