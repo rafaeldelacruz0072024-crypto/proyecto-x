@@ -15,8 +15,8 @@ interface Props {
 const planAccent: Record<string, string> = {
   DAILY: 'from-cyan-500 to-blue-600',
   D10: 'from-blue-500 to-indigo-600',
-  D15: 'from-indigo-500 to-violet-600',
-  D30: 'from-violet-500 to-fuchsia-600',
+  D5: 'from-indigo-500 to-violet-600',
+  D7: 'from-violet-500 to-fuchsia-600',
 };
 
 const InvestmentPanel: React.FC<Props> = ({
@@ -87,6 +87,7 @@ const InvestmentPanel: React.FC<Props> = ({
           <div>
             <p className="text-[10px] font-mono-tech tracking-[0.3em] text-blue-400">Nova Digital</p>
             <h2 className="mt-1 text-2xl font-black tracking-tight text-white sm:text-3xl">Activar nodos</h2>
+            <p className="mt-2 text-sm text-slate-300">Tasas para nuevas activaciones. Tus nodos vigentes conservan su tasa y plazo originales.</p>
           </div>
           <div className="flex w-full items-center justify-between rounded-xl border border-emerald-400/20 bg-emerald-400/5 px-4 py-3 text-left sm:block sm:w-auto sm:px-4 sm:py-2 sm:text-right">
             <p className="text-[9px] uppercase tracking-widest text-slate-500">Wallet Bank</p>
@@ -101,6 +102,7 @@ const InvestmentPanel: React.FC<Props> = ({
             const amount = Number(amounts[plan.id] || 0);
             const minDaily = amount * plan.roi_min_percentage / 100;
             const maxDaily = amount * plan.roi_max_percentage / 100;
+            const fixed = plan.roi_min_percentage === plan.roi_max_percentage;
             const isMaturity = plan.payout_mode === 'maturity';
             return (
               <article key={plan.id} className="flex min-h-[390px] flex-col rounded-2xl border border-slate-700/70 bg-[#0b101d] p-4 shadow-xl transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-400/40 hover:shadow-blue-950/30 sm:min-h-[430px] sm:p-6">
@@ -112,9 +114,14 @@ const InvestmentPanel: React.FC<Props> = ({
                 </div>
 
                 <div className={`bg-gradient-to-r ${planAccent[plan.code] || planAccent.DAILY} bg-clip-text text-4xl font-black leading-none text-transparent sm:text-5xl`}>
-                  {plan.roi_min_percentage}% - {plan.roi_max_percentage}%
+                  {plan.roi_min_percentage}%{!fixed && ` – ${plan.roi_max_percentage}%`}
                 </div>
                 <p className="mt-2 text-xs text-slate-400 sm:text-sm">diario · lunes a viernes</p>
+                {fixed && plan.duration_business_days && (
+                  <p className="mt-2 text-sm font-bold text-emerald-300">
+                    {plan.roi_min_percentage * plan.duration_business_days}% al completar el ciclo
+                  </p>
+                )}
                 <p className="mt-4 min-h-0 text-xs leading-relaxed text-slate-300 sm:mt-5 sm:min-h-[66px] sm:text-sm">{plan.description}</p>
 
                 <div className={`mt-4 text-xs font-bold sm:text-sm ${isMaturity ? 'text-blue-300' : 'text-emerald-400'}`}>
@@ -145,7 +152,7 @@ const InvestmentPanel: React.FC<Props> = ({
                   />
                   {amount > 0 && (
                     <p className="mt-2 text-xs text-slate-500">
-                      Rendimiento diario asignable: ${minDaily.toFixed(2)}–${maxDaily.toFixed(2)}
+                      Rendimiento diario: ${minDaily.toFixed(2)}{!fixed && ` – $${maxDaily.toFixed(2)}`}
                     </p>
                   )}
                   <button

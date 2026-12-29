@@ -668,6 +668,8 @@
             font-weight: 400
         }
 
+        .cycle-total { color: var(--cyan); font-weight: 600; margin-bottom: 1rem; }
+
         .plan-features {
             list-style: none;
             margin: 2rem 0;
@@ -1559,7 +1561,7 @@
                     <div class="sec-card reveal" style="border-color:rgba(31,224,85,.2);background:rgba(31,224,85,.03);cursor:pointer;text-align:center;transition:all .3s" onmouseover="this.style.borderColor='rgba(31,224,85,.5)';this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(31,224,85,.2)';this.style.transform='translateY(0)'">
                         <div style="font-size:2rem;margin-bottom:.75rem">⚡</div>
                         <div class="sec-title" style="color:var(--cyan);font-size:.9rem">Nodos de Inversión</div>
-                        <div class="sec-desc" style="font-size:.8rem">ROI variable por ciclo · Activación diaria · Desde $10</div>
+                        <div class="sec-desc" style="font-size:.8rem">Tasa fija por nodo · Activación diaria · Desde $10</div>
                         <div style="margin-top:.75rem;font-size:.65rem;font-weight:700;color:var(--cyan);text-transform:uppercase;letter-spacing:.15em;opacity:.7">Ver Planes →</div>
                     </div>
                 </a>
@@ -1641,12 +1643,12 @@
         <div class="section-container">
             <div class="section-tag reveal">CICLOS NOVA</div>
             <h2 class="section-title reveal">Elige tu <span style="color:var(--cyan)">ciclo de participación</span></h2>
-            <p class="section-sub reveal">La tasa de ROI se asigna al activar el plan y permanece fija durante todo el contrato. Completa las cuatro tareas diarias para activar el rendimiento.</p>
+            <p class="section-sub reveal">Tasas para nuevas activaciones. Cada contrato vigente conserva su tasa y plazo originales. Completa las cuatro tareas de lunes a viernes.</p>
             <div class="plans-grid">
                 <div class="plan-card reveal">
                     <div class="plan-tag">SIN PLAZO</div>
-                    <div class="plan-title">Plan Diario</div>
-                    <div class="plan-rate">0.2%–0.4% <small>diario</small></div>
+                    <div class="plan-title">Nodo Diario</div>
+                    <div class="plan-rate">2.5% <small>diario</small></div>
                     <ul class="plan-features">
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
@@ -1659,25 +1661,26 @@
                                 </svg></span> ROI acreditado al completar tareas</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
-                                </svg></span> Disponible en wallet_balance</li>
+                                </svg></span> Abono en el saldo de la cuenta</li>
                     </ul>
                     <a href="https://proyecto-x-user.vercel.app/?action=register" class="btn-secondary"
                         style="width:100%;justify-content:center;padding:.8rem">Activar plan →</a>
                 </div>
                 <div class="plan-card featured reveal reveal-delay-1">
-                    <div class="plan-tag">10 DÍAS HÁBILES</div>
-                    <div class="plan-title">Plan 10 días</div>
-                    <div class="plan-rate">0.6%–0.8% <small>diario</small></div>
+                    <div class="plan-tag">5 DÍAS HÁBILES</div>
+                    <div class="plan-title">Nodo 5 días</div>
+                    <div class="plan-rate">5% <small>diario</small></div>
+                    <div class="cycle-total">25% al completar el ciclo</div>
                     <ul class="plan-features">
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
                                 </svg></span> Tasa asignada y fija por contrato</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
-                                </svg></span> 4 tareas diarias consecutivas</li>
+                                </svg></span> 4 tareas por día hábil</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
-                                </svg></span> ROI acumulado durante el ciclo</li>
+                                </svg></span> Si omites un día hábil, el progreso y el ROI pendiente vuelven a cero</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
                                 </svg></span> Capital + ROI al vencimiento</li>
@@ -1686,19 +1689,20 @@
                         style="width:100%;justify-content:center;padding:.8rem">Activar plan →</a>
                 </div>
                 <div class="plan-card reveal reveal-delay-2">
-                    <div class="plan-tag">15 DÍAS HÁBILES</div>
-                    <div class="plan-title">Plan 15 días</div>
-                    <div class="plan-rate">1%–1.3% <small>diario</small></div>
+                    <div class="plan-tag">7 DÍAS HÁBILES</div>
+                    <div class="plan-title">Nodo 7 días</div>
+                    <div class="plan-rate">4% <small>diario</small></div>
+                    <div class="cycle-total">28% al completar el ciclo</div>
                     <ul class="plan-features">
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
                                 </svg></span> Tasa asignada y fija por contrato</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
-                                </svg></span> 4 tareas diarias consecutivas</li>
+                                </svg></span> 4 tareas por día hábil</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
-                                </svg></span> ROI acumulado durante el ciclo</li>
+                                </svg></span> Si omites un día hábil, el progreso y el ROI pendiente vuelven a cero</li>
                         <li><span class="check"><svg viewBox="0 0 24 24">
                                     <path d="M20 6L9 17l-5-5" />
                                 </svg></span> Capital + ROI al vencimiento</li>
@@ -1707,13 +1711,14 @@
                         style="width:100%;justify-content:center;padding:.8rem">Activar plan →</a>
                 </div>
                 <div class="plan-card reveal reveal-delay-2">
-                    <div class="plan-tag">30 DÍAS HÁBILES</div>
-                    <div class="plan-title">Plan 30 días</div>
-                    <div class="plan-rate">1.6%–2% <small>diario</small></div>
+                    <div class="plan-tag">10 DÍAS HÁBILES</div>
+                    <div class="plan-title">Nodo 10 días</div>
+                    <div class="plan-rate">3% <small>diario</small></div>
+                    <div class="cycle-total">30% al completar el ciclo</div>
                     <ul class="plan-features">
                         <li><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg></span> Tasa asignada y fija por contrato</li>
-                        <li><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg></span> 4 tareas diarias consecutivas</li>
-                        <li><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg></span> ROI acumulado durante el ciclo</li>
+                        <li><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg></span> 4 tareas por día hábil</li>
+                        <li><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg></span> Si omites un día hábil, el progreso y el ROI pendiente vuelven a cero</li>
                         <li><span class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg></span> Capital + ROI al vencimiento</li>
                     </ul>
                     <a href="https://proyecto-x-user.vercel.app/?action=register" class="btn-secondary"
@@ -1895,7 +1900,7 @@
                         <div style="background:rgba(31,224,85,.05);border:1px solid rgba(31,224,85,.2);border-radius:16px;padding:1.5rem;text-align:right">
                             <div style="font-size:.6rem;font-weight:800;color:var(--cyan);text-transform:uppercase;letter-spacing:.2em;margin-bottom:.4rem">FASE 1 · ACTIVO</div>
                             <div style="font-size:1rem;font-weight:800;color:#e4eee7;margin-bottom:.4rem">Nodos de Inversión ROI</div>
-                            <div style="font-size:.8rem;color:#698671">Planes Diario, 10, 15 y 30 días · Desde $10 USDT</div>
+                            <div style="font-size:.8rem;color:#698671">Nodos Diario, 5, 7 y 10 días · Desde $10 USDT</div>
                         </div>
                         <div style="width:44px;height:44px;border-radius:50%;background:rgba(31,224,85,.15);border:2px solid var(--cyan);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 0 20px rgba(31,224,85,.3);font-size:1.2rem">⚡</div>
                         <div></div>
